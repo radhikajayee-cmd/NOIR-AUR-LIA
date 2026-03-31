@@ -1,68 +1,177 @@
-# Aura Craft Reveal
+<p align="center">
+  <img src="public/logo.png" width="120" />
+</p>
 
-A modern React application built with Vite, TypeScript, and Tailwind CSS.
+# 👜 NOIR AURÉLIA — Luxury Handcrafted Experience
 
-## Getting Started
+NOIR AURÉLIA is a premium digital experience crafted to showcase luxury handbags with elegance, precision, and modern aesthetics. Designed to reflect high-end fashion brands, this project delivers a visually immersive and sophisticated user interface.
 
-### Prerequisites
+---
 
-- Node.js (version 18 or higher)
-- npm or yarn
+## 🌐 Live Experience
 
-### Installation
+🔗 **Explore the Collection:**
+👉 https://noir-aur-lia.vercel.app/
 
-1. Clone the repository:
-   ```sh
-   git clone <YOUR_GIT_URL>
-   cd <YOUR_PROJECT_NAME>
-   ```
+---
 
-2. Install dependencies:
-   ```sh
-   npm install
-   ```
+## 📸 Visual Showcase
 
-3. Start the development server:
-   ```sh
-   npm run dev
-   ```
+### 🖤 Homepage
 
-4. Open your browser and navigate to `http://localhost:8080`
+![Homepage](image.png)
 
-## Available Scripts
+### 👜 Luxury Collection
 
-- `npm run dev` - Start the development server
-- `npm run build` - Build the project for production
-- `npm run preview` - Preview the production build
-- `npm run lint` - Run ESLint
-- `npm run test` - Run tests
+![Collections](image-1.png)
 
-## Technologies Used
+### ✨ UI Experience
 
-- **Vite** - Build tool and development server
-- **React** - UI library
-- **TypeScript** - Type-safe JavaScript
-- **Tailwind CSS** - Utility-first CSS framework
-- **shadcn/ui** - Re-usable UI components
-- **Framer Motion** - Animation library
+![UI](image-2.png)
 
-## Project Structure
 
+
+---
+
+## 🧠 Brand Vision
+
+NOIR AURÉLIA represents the fusion of:
+
+* Timeless craftsmanship
+* Modern luxury aesthetics
+* Minimal yet powerful design
+
+This project focuses on delivering a **high-end brand feel** through digital interaction.
+
+---
+
+## 🚀 Features
+
+✨ Luxury-inspired UI design
+⚡ Ultra-fast performance
+🎯 Smooth animations & transitions
+📱 Fully responsive (mobile-first)
+🎨 Clean, scalable architecture
+🧩 Reusable component structure
+
+---
+
+## 🛠️ Tech Stack
+
+### 🌐 Frontend
+
+* ⚛️ React.js
+* ⚡ Vite
+
+### 🎨 Styling
+
+* Tailwind CSS
+* Custom CSS
+
+### 🎭 Animations
+
+* Framer Motion
+
+### 📦 Package Management
+
+* npm / bun
+
+### 🚀 Deployment
+
+* Vercel
+
+---
+
+## 📂 Project Structure
+
+```id="8tq4kw"
+auracraft-elite/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   └── App.jsx
+├── index.html
+├── package.json
+└── README.md
 ```
-src/
-├── components/     # Reusable UI components
-├── pages/         # Page components
-├── hooks/         # Custom React hooks
-├── lib/           # Utility functions
-└── assets/        # Static assets
+
+---
+
+## ⚙️ Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash id="sclp7p"
+git clone https://github.com/radhikajayee-cmd/NOIR-AUR-LIA.git
 ```
 
-## Deployment
+### 2️⃣ Navigate to project
 
-Build the project for production:
+```bash id="zh4uxg"
+cd auracraft-elite
+```
 
-```sh
+### 3️⃣ Install dependencies
+
+```bash id="ll3a2q"
+npm install
+```
+
+### 4️⃣ Run development server
+
+```bash id="0h4y7p"
+npm run dev
+```
+
+---
+
+## 🚀 Production Build
+
+```bash id="q6n2pu"
 npm run build
 ```
 
-The built files will be in the `dist` directory, ready for deployment to any static hosting service.
+---
+
+## 🌍 Deployment
+
+This project is deployed using **Vercel**.
+
+To deploy your own:
+
+1. Push your code to GitHub
+2. Connect repository to Vercel
+3. Deploy instantly
+
+---
+
+## 🎯 Highlights
+
+* Designed with a **luxury fashion brand mindset**
+* Focused on **visual storytelling & elegance**
+* Built with **modern scalable frontend architecture**
+
+---
+
+## 👩‍💻 Author
+
+**Radhika Jayee**
+🔗 https://github.com/radhikajayee-cmd
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+> 👜 *NOIR AURÉLIA — Crafted for Elegance, Designed for Luxury.*
